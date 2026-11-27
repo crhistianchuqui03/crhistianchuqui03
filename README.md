@@ -26,3 +26,9 @@ Me interesa aplicar la **ciencia de datos** y el **machine learning** a problema
 **Web y bases de datos:** Flask · Laravel · PostgreSQL  
 **Herramientas:** Git · GitHub · Docker · Jenkins · Wazuh  
 **Gestión de TI:** COBIT 2019
+
+---
+
+## 📫 Contacto
+
+✉️ [crhistian.chuquitarqui@upeu.edu.pe](mailto:crhistian.chuquitarqui@upeu.edu.pe)
